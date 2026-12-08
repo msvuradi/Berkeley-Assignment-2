@@ -22,7 +22,7 @@ The HistGradientBoosting model performed best on the test set:
 Permutation importance identified vehicle age and odometer as the strongest measured price drivers. Use model estimates as pricing guidance, with additional review for unusual or high-value vehicles.
 
 ## Files
-- dealership_model_evaluation.png`: model comparison and feature-importance charts.
-- data/vehicles.csv`: input dataset
+- dealership_model_evaluation.png: model comparison and feature-importance charts.
+- data/vehicles.csv: input dataset
 - images/crisp.png
 - images/Kurt.jpeg
